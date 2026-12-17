@@ -523,3 +523,10 @@ button.btn{font:700 15px/1.2 var(--tit)}
 .foto-e__cap{color:#6E1A1F}
 .pasos li{color:var(--tinta)}
 .kit-line .kit-qty button,.kit-lines .kit-qty button,.kit-line button{min-width:44px;min-height:44px}
+.pin{max-width:none!important;width:52px!important;height:62px!important}
+.franja a{white-space:nowrap}
+@media (min-width:1024px) and (max-width:1199px){
+  .franja__links{gap:16px}
+  .franja__links a[href="#que-pido"],.franja__links a[href="#llegar"]{display:none}
+  .franja__datos span{display:none}
+}

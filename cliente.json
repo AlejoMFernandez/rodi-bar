@@ -1530,5 +1530,8 @@
   "tuPedido": "La comanda",
   "verPedido": "Ver la comanda",
   "carritoVacio": "Todavía no pediste nada. ¿Qué pido?"
+ },
+ "cartaQR": {
+  "url": "https://rodi-bar-recoleta.vercel.app/carta/"
  }
 }

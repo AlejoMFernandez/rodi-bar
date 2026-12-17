@@ -1,0 +1,1534 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "rodi-bar",
+ "nombre": "Rodi Bar",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491151941600",
+ "instagram": "rodibar_restaurante",
+ "prefijoPedido": "RB",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo-bordo.png",
+  "logoPanel": "img/logo-crema.png",
+  "favicon": "img/favicon.png",
+  "logoClaro": "",
+  "isotipo": "img/cocinero.svg",
+  "colores": {
+   "fondo": "#FBF6EA",
+   "superficie": "#FFFFFF",
+   "texto": "#2A1916",
+   "primario": "#7A1F24",
+   "sobrePrimario": "#F1E6CF",
+   "acento": "#E39A4B",
+   "sobreAcento": "#2A1916",
+   "borde": "#E2D2B4",
+   "suave": "#6B514B"
+  },
+  "fuentes": {
+   "titulos": "'Libre Baskerville', Georgia, serif",
+   "texto": "'Source Serif 4', Georgia, serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "suave",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "24:00"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "24:00"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "24:00"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "24:00"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "24:00"
+   ]
+  ],
+  "sab": [
+   [
+    "08:00",
+    "24:00"
+   ]
+  ],
+  "dom": []
+ },
+ "reservas": {
+  "intervaloMin": 30,
+  "duracionMin": 90,
+  "capacidad": 60,
+  "maxPersonas": 12,
+  "anticipacionMin": 60,
+  "diasAdelante": 30,
+  "ultimoTurnoMin": 60,
+  "cerrados": []
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro",
+   "envio"
+  ],
+  "envio": 0,
+  "minimo": 0
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "platos-frios-y-fiambres",
+    "nombre": "Platos fríos y fiambres",
+    "orden": 0,
+    "bajada": "Cold Starters"
+   },
+   {
+    "id": "quesos",
+    "nombre": "Quesos",
+    "orden": 1,
+    "bajada": "Cheese"
+   },
+   {
+    "id": "tortillas-y-omelettes",
+    "nombre": "Tortillas y omelettes",
+    "orden": 2,
+    "bajada": "Tortillas and omelettes"
+   },
+   {
+    "id": "ensaladas",
+    "nombre": "Ensaladas",
+    "orden": 3,
+    "bajada": "Salads"
+   },
+   {
+    "id": "guarniciones",
+    "nombre": "Guarniciones",
+    "orden": 4,
+    "bajada": "Garnish"
+   },
+   {
+    "id": "minutas",
+    "nombre": "Minutas",
+    "orden": 5,
+    "bajada": "Other Hot Dishes"
+   },
+   {
+    "id": "pastas",
+    "nombre": "Pastas",
+    "orden": 6,
+    "bajada": "Pasta"
+   },
+   {
+    "id": "parrilla",
+    "nombre": "Parrilla",
+    "orden": 7,
+    "bajada": "From The Grill"
+   },
+   {
+    "id": "pescados",
+    "nombre": "Pescados",
+    "orden": 8,
+    "bajada": "Fish"
+   },
+   {
+    "id": "postres",
+    "nombre": "Postres",
+    "orden": 9,
+    "bajada": "Desserts"
+   },
+   {
+    "id": "helados",
+    "nombre": "Helados",
+    "orden": 10,
+    "bajada": "Ice Creams"
+   }
+  ],
+  "productos": [
+   {
+    "id": "melon-con-jamon-crudo",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Melón con jamón crudo",
+    "descripcion": "Raw ham with melon",
+    "precio": 21000,
+    "orden": 0
+   },
+   {
+    "id": "matambre-casero-con-ensalada-rusa",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Matambre casero con ensalada rusa",
+    "descripcion": "Sliced cold meat with russian salad",
+    "precio": 19500,
+    "orden": 1
+   },
+   {
+    "id": "vithel-tone",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Vithel toné",
+    "descripcion": "Slices of veal cover with mayo and tuna sauce (Vitello Tonnato)",
+    "precio": 19500,
+    "orden": 2
+   },
+   {
+    "id": "lengua-en-salsa-criolla",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Lengua en salsa criolla",
+    "descripcion": "Tongue in creoles sauce (tomato, onion, red peppers)",
+    "precio": 19000,
+    "orden": 3
+   },
+   {
+    "id": "salpicon-de-ave",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Salpicón de ave",
+    "descripcion": "Chicken salad",
+    "precio": 18500,
+    "orden": 4
+   },
+   {
+    "id": "tomate-relleno-de-atun-con-ensalada-rusa",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Tomate relleno de atún con ensalada rusa",
+    "descripcion": "Tomato stuffed with tuna, potatoes, carrots and peas with mayo",
+    "precio": 18500,
+    "orden": 5
+   },
+   {
+    "id": "jamon-crudo",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Jamón crudo",
+    "descripcion": "Raw ham",
+    "precio": 23000,
+    "orden": 6
+   },
+   {
+    "id": "fiambre-surtido",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Fiambre surtido",
+    "descripcion": "Assorted ham and cold cuts",
+    "precio": 23000,
+    "orden": 7
+   },
+   {
+    "id": "palmitos-con-salsa-golf",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Palmitos con salsa golf",
+    "descripcion": "Palm hearts with Thousand Island dressing",
+    "precio": 19000,
+    "orden": 8
+   },
+   {
+    "id": "atun-primavera",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Atún primavera",
+    "descripcion": "Tuna, tomato, onion, red pepper, olives and egg",
+    "precio": 19000,
+    "orden": 9
+   },
+   {
+    "id": "berenjenas-en-escabeche",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Berenjenas en escabeche",
+    "descripcion": "Aubergines in spiced vinegar and olive oil",
+    "precio": 17000,
+    "orden": 10
+   },
+   {
+    "id": "muzzarella-con-oliva-y-pimienta",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Muzzarella con oliva y pimienta",
+    "descripcion": "Mozzarella cheese with olive and pepper",
+    "precio": 18500,
+    "orden": 11
+   },
+   {
+    "id": "muzzarella-a-la-milanesa",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Muzzarella a la milanesa",
+    "descripcion": "Breaded mozzarella cheese",
+    "precio": 20000,
+    "orden": 12
+   },
+   {
+    "id": "sardinas-con-cebolla",
+    "categoria": "platos-frios-y-fiambres",
+    "nombre": "Sardinas con cebolla",
+    "descripcion": "Sardines with onion",
+    "precio": 18500,
+    "orden": 13
+   },
+   {
+    "id": "roquefort",
+    "categoria": "quesos",
+    "nombre": "Roquefort",
+    "descripcion": "Argentine roquefort (blue cheese)",
+    "precio": 15000,
+    "orden": 14
+   },
+   {
+    "id": "mar-del-plata",
+    "categoria": "quesos",
+    "nombre": "Mar del Plata",
+    "descripcion": "Mar del Plata cheese",
+    "precio": 12000,
+    "orden": 15
+   },
+   {
+    "id": "cuartirolo",
+    "categoria": "quesos",
+    "nombre": "Cuartirolo",
+    "descripcion": "Soft cheese",
+    "precio": 12000,
+    "orden": 16
+   },
+   {
+    "id": "tortilla-de-papas-o-verdura",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Tortilla de papas o verdura",
+    "descripcion": "Potato or vegetable tortilla",
+    "precio": 18000,
+    "orden": 17
+   },
+   {
+    "id": "tortilla-de-papas-y-cebolla",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Tortilla de papas y cebolla",
+    "descripcion": "Potato and onion tortilla",
+    "precio": 19000,
+    "orden": 18
+   },
+   {
+    "id": "tortilla",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Tortilla a la española",
+    "descripcion": "Spanish tortilla",
+    "precio": 21500,
+    "foto": "img/p-tortilla-360.webp",
+    "orden": 19
+   },
+   {
+    "id": "omelette-de-jamon",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Omelette de jamón",
+    "descripcion": "Ham omelette",
+    "precio": 17500,
+    "orden": 20
+   },
+   {
+    "id": "omelette-de-jamon-y-queso",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Omelette de jamón y queso",
+    "descripcion": "Ham and cheese omelette",
+    "precio": 17500,
+    "orden": 21
+   },
+   {
+    "id": "omelette-de-champignones",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Omelette de champignones",
+    "descripcion": "Mushrooms omelette",
+    "precio": 21000,
+    "orden": 22
+   },
+   {
+    "id": "revuelto-gramajo",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Revuelto gramajo",
+    "descripcion": "Scrambled eggs with fried potatoes and ham",
+    "precio": 19500,
+    "orden": 23
+   },
+   {
+    "id": "revuelto-a-la-americana-tomate-y-jamon",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Revuelto a la americana (tomate y jamón)",
+    "descripcion": "Scrambled eggs with tomato and ham",
+    "precio": 19500,
+    "orden": 24
+   },
+   {
+    "id": "bocadillos-de-acelga",
+    "categoria": "tortillas-y-omelettes",
+    "nombre": "Bocadillos de acelga",
+    "descripcion": "Fried chard donuts",
+    "precio": 16500,
+    "orden": 25
+   },
+   {
+    "id": "rucula",
+    "categoria": "ensaladas",
+    "nombre": "Rúcula",
+    "descripcion": "Arugula",
+    "precio": 8000,
+    "orden": 26
+   },
+   {
+    "id": "lechuga-o-radicheta-o-zanahoria",
+    "categoria": "ensaladas",
+    "nombre": "Lechuga o radicheta o zanahoria",
+    "descripcion": "Lettuce, radicchio or carrot",
+    "precio": 8000,
+    "orden": 27
+   },
+   {
+    "id": "apio",
+    "categoria": "ensaladas",
+    "nombre": "Apio",
+    "descripcion": "Celery",
+    "precio": 8500,
+    "orden": 28
+   },
+   {
+    "id": "apio-y-roquefort",
+    "categoria": "ensaladas",
+    "nombre": "Apio y roquefort",
+    "descripcion": "Celery and blue cheese",
+    "precio": 12500,
+    "orden": 29
+   },
+   {
+    "id": "apio-y-manzana",
+    "categoria": "ensaladas",
+    "nombre": "Apio y manzana",
+    "descripcion": "Celery and apple",
+    "precio": 9500,
+    "orden": 30
+   },
+   {
+    "id": "remolacha-y-chauchas",
+    "categoria": "ensaladas",
+    "nombre": "Remolacha y chauchas",
+    "descripcion": "Beetroot and beans",
+    "precio": 9500,
+    "orden": 31
+   },
+   {
+    "id": "zanahoria-apio-y-huevo",
+    "categoria": "ensaladas",
+    "nombre": "Zanahoria, apio y huevo",
+    "descripcion": "Carrot, celery and egg",
+    "precio": 9500,
+    "orden": 32
+   },
+   {
+    "id": "mixta-lechuga-tomate-y-cebolla",
+    "categoria": "ensaladas",
+    "nombre": "Mixta (lechuga, tomate y cebolla)",
+    "descripcion": "Lettuce, tomato and onion",
+    "precio": 9000,
+    "orden": 33
+   },
+   {
+    "id": "completa",
+    "categoria": "ensaladas",
+    "nombre": "Completa",
+    "descripcion": "Large salad with lots of veggies",
+    "precio": 13500,
+    "orden": 34
+   },
+   {
+    "id": "palmitos-zanahoria-apio-y-huevo",
+    "categoria": "ensaladas",
+    "nombre": "Palmitos, zanahoria, apio y huevo",
+    "descripcion": "Palmhearts, carrot, celery egg",
+    "precio": 15500,
+    "orden": 35
+   },
+   {
+    "id": "tomate-papa-y-huevo",
+    "categoria": "ensaladas",
+    "nombre": "Tomate, papa y huevo",
+    "descripcion": "Tomato, potato and egg",
+    "precio": 10000,
+    "orden": 36
+   },
+   {
+    "id": "lechuga-tomate-aceitunas-jamon-y-queso",
+    "categoria": "ensaladas",
+    "nombre": "Lechuga, tomate, aceitunas, jamón y queso",
+    "descripcion": "Lettuce, tomato, olive, ham and cheese",
+    "precio": 15500,
+    "orden": 37
+   },
+   {
+    "id": "criolla-tomate-cebolla-y-ajies",
+    "categoria": "ensaladas",
+    "nombre": "Criolla (tomate, cebolla y ajíes)",
+    "descripcion": "Creole (tomato, onions and green peppers)",
+    "precio": 9500,
+    "orden": 38
+   },
+   {
+    "id": "atun-papa-y-huevo",
+    "categoria": "ensaladas",
+    "nombre": "Atún, papa y huevo",
+    "descripcion": "Tuna, potato and egg",
+    "precio": 14000,
+    "orden": 39
+   },
+   {
+    "id": "ensalada-rodi",
+    "categoria": "ensaladas",
+    "nombre": "Ensalada “Rodi”",
+    "descripcion": "Pollo, manzana, lechuga, cebolla y salsa golf · “Rodi” salad (chicken, apple, lettuce, onion and Thousand Island dressing)",
+    "precio": 15500,
+    "etiquetas": [
+     "casa"
+    ],
+    "orden": 40
+   },
+   {
+    "id": "waldorf-manzana-apio-nuez-y-crema-de-leche",
+    "categoria": "ensaladas",
+    "nombre": "Waldorf (manzana, apio, nuez y crema de leche",
+    "descripcion": "Waldorf (apple, celery, nuts and fresh cream)",
+    "precio": 15500,
+    "orden": 41
+   },
+   {
+    "id": "papa-remolacha-y-choclo",
+    "categoria": "ensaladas",
+    "nombre": "Papa, remolacha y choclo",
+    "descripcion": "Potato, beetroot and corn",
+    "precio": 10000,
+    "orden": 42
+   },
+   {
+    "id": "caprese-tomate-mozzarella-y-albahaca",
+    "categoria": "ensaladas",
+    "nombre": "Caprese (tomate, mozzarella y albahaca)",
+    "descripcion": "Caprese (tomato, mozzarella and basil)",
+    "precio": 15500,
+    "orden": 43
+   },
+   {
+    "id": "porcion-de-papas-fritas",
+    "categoria": "guarniciones",
+    "nombre": "Porción de papas fritas",
+    "descripcion": "French fries",
+    "precio": 11000,
+    "orden": 44
+   },
+   {
+    "id": "papas-fritas-a-la-provenzal",
+    "categoria": "guarniciones",
+    "nombre": "Papas fritas a la provenzal",
+    "descripcion": "French fries with parsley and garlic",
+    "precio": 11500,
+    "orden": 45
+   },
+   {
+    "id": "porcion-de-papas-a-la-crema",
+    "categoria": "guarniciones",
+    "nombre": "Porción de papas a la crema",
+    "descripcion": "Potatoes in cream sauce",
+    "precio": 12500,
+    "orden": 46
+   },
+   {
+    "id": "porcion-de-pure-o-papas-al-natural",
+    "categoria": "guarniciones",
+    "nombre": "Porción de puré o papas al natural",
+    "descripcion": "Mashed potatoes or boiled potatoes",
+    "precio": 11000,
+    "orden": 47
+   },
+   {
+    "id": "porcion-de-acelga-a-la-crema",
+    "categoria": "guarniciones",
+    "nombre": "Porción de acelga a la crema",
+    "descripcion": "Chard with cream sauce",
+    "precio": 13000,
+    "orden": 48
+   },
+   {
+    "id": "acelga-al-natural",
+    "categoria": "guarniciones",
+    "nombre": "Acelga al natural",
+    "descripcion": "Boiled chard",
+    "precio": 11000,
+    "orden": 49
+   },
+   {
+    "id": "espinacas-a-la-crema",
+    "categoria": "guarniciones",
+    "nombre": "Espinacas a la crema",
+    "descripcion": "Spinach in cream sauce",
+    "precio": 13000,
+    "orden": 50
+   },
+   {
+    "id": "espinaca-saltada-con-ajo-y-oliva",
+    "categoria": "guarniciones",
+    "nombre": "Espinaca saltada con ajo y oliva",
+    "descripcion": "Fried spinach with garlic and olive oil",
+    "precio": 11500,
+    "orden": 51
+   },
+   {
+    "id": "pure-de-calabaza",
+    "categoria": "guarniciones",
+    "nombre": "Puré de calabaza",
+    "descripcion": "Mashed butternut squash",
+    "precio": 11000,
+    "orden": 52
+   },
+   {
+    "id": "porcion-de-arroz-blanco-o-amarillo",
+    "categoria": "guarniciones",
+    "nombre": "Porción de arroz blanco o amarillo",
+    "descripcion": "White or yellow rice",
+    "precio": 11000,
+    "orden": 53
+   },
+   {
+    "id": "panache-de-verduras",
+    "categoria": "guarniciones",
+    "nombre": "Panaché de verduras",
+    "descripcion": "Vegetable stew",
+    "precio": 15500,
+    "orden": 54
+   },
+   {
+    "id": "milanesa",
+    "categoria": "minutas",
+    "nombre": "Milanesa de ternera",
+    "descripcion": "Breaded beef escalope (Wiener Schnitzel)",
+    "precio": 17000,
+    "foto": "img/p-milanesa-360.webp",
+    "orden": 55
+   },
+   {
+    "id": "milanesa-a-la-napolitana",
+    "categoria": "minutas",
+    "nombre": "Milanesa a la napolitana",
+    "descripcion": "Breaded beef escalope with ham, cheese and tomato sauce",
+    "precio": 21000,
+    "orden": 56
+   },
+   {
+    "id": "milanesa-de-lomo",
+    "categoria": "minutas",
+    "nombre": "Milanesa de lomo",
+    "descripcion": "Breaded escalope of filet mignon",
+    "precio": 28000,
+    "orden": 57
+   },
+   {
+    "id": "milanesa-de-lomo-napolitana",
+    "categoria": "minutas",
+    "nombre": "Milanesa de lomo napolitana",
+    "descripcion": "Breaded beef escalope with ham, cheese and tomato sauce",
+    "precio": 32000,
+    "orden": 58
+   },
+   {
+    "id": "suprema-milanesa-sola",
+    "categoria": "minutas",
+    "nombre": "Suprema milanesa sola",
+    "descripcion": "Breaded chicken breast",
+    "precio": 18500,
+    "orden": 59
+   },
+   {
+    "id": "suprema-maryland",
+    "categoria": "minutas",
+    "nombre": "Suprema Maryland",
+    "descripcion": "Breaded chicken breast “Maryland”",
+    "precio": 27500,
+    "orden": 60
+   },
+   {
+    "id": "suprema-napolitana-con-papas-fritas",
+    "categoria": "minutas",
+    "nombre": "Suprema napolitana con papas fritas",
+    "descripcion": "Breaded chicken breast with ham, cheese and tomato sauce",
+    "precio": 27500,
+    "orden": 61
+   },
+   {
+    "id": "suprema-a-la-suiza-con-papas-paille",
+    "categoria": "minutas",
+    "nombre": "Suprema a la suiza con papas paille",
+    "descripcion": "Breaded chicken breast with cheese and white sauce",
+    "precio": 27500,
+    "orden": 62
+   },
+   {
+    "id": "bocatinos-de-pollo-al-verdeo",
+    "categoria": "minutas",
+    "nombre": "Bocatinos de pollo al verdeo",
+    "descripcion": "Sauteed chicken with white wine and scallion sauce",
+    "precio": 25500,
+    "orden": 63
+   },
+   {
+    "id": "14-de-pollo-a-la-provenzal",
+    "categoria": "minutas",
+    "nombre": "¼ de pollo a la provenzal",
+    "descripcion": "Chicken with garlic and parsley",
+    "precio": 25500,
+    "orden": 64
+   },
+   {
+    "id": "arroz-a-la-cubana",
+    "categoria": "minutas",
+    "nombre": "Arroz a la cubana",
+    "descripcion": "Rice with bananas, fried egg, ham, red peppers",
+    "precio": 17000,
+    "orden": 65
+   },
+   {
+    "id": "arroz-con-14-de-pollo",
+    "categoria": "minutas",
+    "nombre": "Arroz con ¼ de pollo",
+    "descripcion": "Chicken with rice",
+    "precio": 22500,
+    "orden": 66
+   },
+   {
+    "id": "berenjenas-a-la-napolitana",
+    "categoria": "minutas",
+    "nombre": "Berenjenas a la napolitana",
+    "descripcion": "Aubergines with ham, cheese and tomato sauce",
+    "precio": 18000,
+    "orden": 67
+   },
+   {
+    "id": "pastel-de-papas",
+    "categoria": "minutas",
+    "nombre": "Pastel de papas",
+    "descripcion": "Shepherd’s pie",
+    "precio": 18000,
+    "orden": 68
+   },
+   {
+    "id": "colita-al-horno-con-papas",
+    "categoria": "minutas",
+    "nombre": "Colita al horno con papas",
+    "descripcion": "Oven-roasted beef rump with potatoes",
+    "precio": 27500,
+    "orden": 69
+   },
+   {
+    "id": "escalopes-de-lomo-a-la-romana-con-pure",
+    "categoria": "minutas",
+    "nombre": "Escalopes de lomo a la romana con puré",
+    "descripcion": "Beef filet strips fried in batter and mashed potatoes",
+    "precio": 30000,
+    "orden": 70
+   },
+   {
+    "id": "escalopes-de-lomo-al-marsala-con-papas-noisette",
+    "categoria": "minutas",
+    "nombre": "Escalopes de lomo al marsala con papas noisette",
+    "descripcion": "Beef filet strips with Marsala sauce and noisette potatoes",
+    "precio": 34500,
+    "orden": 71
+   },
+   {
+    "id": "lomitos-de-pollo-a-la-provenzal",
+    "categoria": "minutas",
+    "nombre": "Lomitos de pollo a la provenzal",
+    "descripcion": "Provençal chicken loins",
+    "precio": 23500,
+    "orden": 72
+   },
+   {
+    "id": "cintas-caseras-a-la-bolognesa",
+    "categoria": "pastas",
+    "nombre": "Cintas caseras a la bolognesa",
+    "descripcion": "Home made spaghetti Bolognese",
+    "precio": 19000,
+    "orden": 73
+   },
+   {
+    "id": "cintas-caseras-al-filetto",
+    "categoria": "pastas",
+    "nombre": "Cintas caseras al filetto",
+    "descripcion": "Home made spaghetti with tomato sauce",
+    "precio": 17500,
+    "orden": 74
+   },
+   {
+    "id": "cintas-caseras-rosa",
+    "categoria": "pastas",
+    "nombre": "Cintas caseras rosa",
+    "descripcion": "Home made spaghetti with pink sauce",
+    "precio": 19000,
+    "orden": 75
+   },
+   {
+    "id": "cintas-caseras-a-la-putanesca",
+    "categoria": "pastas",
+    "nombre": "Cintas caseras a la putanesca",
+    "descripcion": "Home made spaghetti with anchovies and tomato sauce",
+    "precio": 25000,
+    "orden": 76
+   },
+   {
+    "id": "cintas-caseras-a-la-parisienne",
+    "categoria": "pastas",
+    "nombre": "Cintas caseras a la parisienne",
+    "descripcion": "Home made spaghetti parisienne",
+    "precio": 28000,
+    "orden": 77
+   },
+   {
+    "id": "ravioles-caseros-al-tuco",
+    "categoria": "pastas",
+    "nombre": "Ravioles caseros al tuco",
+    "descripcion": "Homemade ravioli in tomato sauce",
+    "precio": 19000,
+    "orden": 78
+   },
+   {
+    "id": "ravioles-con-salsa-bolognesa",
+    "categoria": "pastas",
+    "nombre": "Ravioles con salsa bolognesa",
+    "descripcion": "Ravioli with bolognese sauce",
+    "precio": 20500,
+    "orden": 79
+   },
+   {
+    "id": "ravioles-con-salsa-rosa",
+    "categoria": "pastas",
+    "nombre": "Ravioles con salsa rosa",
+    "descripcion": "Ravioli with pink sauce",
+    "precio": 20500,
+    "orden": 80
+   },
+   {
+    "id": "ravioles-a-la-parisienne",
+    "categoria": "pastas",
+    "nombre": "Ravioles a la parisienne",
+    "descripcion": "Ravioli with parisienne sauce",
+    "precio": 29000,
+    "orden": 81
+   },
+   {
+    "id": "ravioles-4-quesos",
+    "categoria": "pastas",
+    "nombre": "Ravioles 4 quesos",
+    "descripcion": "Ravioli with four cheese sauce (Quattro formaggi)",
+    "precio": 27000,
+    "orden": 82
+   },
+   {
+    "id": "creppes-de-espinaca-y-queso-con-salsa-blanca",
+    "categoria": "pastas",
+    "nombre": "Creppes de espinaca y queso con salsa blanca",
+    "descripcion": "Spinach and cheese creppes with white sauce",
+    "precio": 26000,
+    "orden": 83
+   },
+   {
+    "id": "creppes-de-espinaca-y-queso-con-salsa-4-queso",
+    "categoria": "pastas",
+    "nombre": "Creppes de espinaca y queso con salsa 4 queso",
+    "descripcion": "Spinach and cheese creppes with four cheese sauce (Quattro formaggi)",
+    "precio": 31000,
+    "orden": 84
+   },
+   {
+    "id": "creppes-de-espinaca-y-queso-con-salsa-fileto",
+    "categoria": "pastas",
+    "nombre": "Creppes de espinaca y queso con salsa fileto",
+    "descripcion": "Spinach and cheese creppes with tomato sauce",
+    "precio": 26000,
+    "orden": 85
+   },
+   {
+    "id": "noquis-al-filetto",
+    "categoria": "pastas",
+    "nombre": "Ñoquis al filetto",
+    "descripcion": "Gnocchi with tomato sauce",
+    "precio": 19000,
+    "orden": 86
+   },
+   {
+    "id": "noquis-4-queso",
+    "categoria": "pastas",
+    "nombre": "Ñoquis 4 queso",
+    "descripcion": "Gnocchi with four cheese sauce (Quattro formaggi)",
+    "precio": 27000,
+    "orden": 87
+   },
+   {
+    "id": "noquis-salsa-rosa",
+    "categoria": "pastas",
+    "nombre": "Ñoquis salsa rosa",
+    "descripcion": "Gnocchi with pink sauce",
+    "precio": 20500,
+    "orden": 88
+   },
+   {
+    "id": "noquis-salsa-bolognesa",
+    "categoria": "pastas",
+    "nombre": "Ñoquis salsa bolognesa",
+    "descripcion": "Gnocchi with Bolognese sauce",
+    "precio": 20500,
+    "orden": 89
+   },
+   {
+    "id": "fussili-putanesca",
+    "categoria": "pastas",
+    "nombre": "Fussili Putanesca",
+    "descripcion": "Fussilli with anchovies and tomato sauce",
+    "precio": 29500,
+    "orden": 90
+   },
+   {
+    "id": "fussili-filetto",
+    "categoria": "pastas",
+    "nombre": "Fussili filetto",
+    "descripcion": "Fussilli with tomato sauce",
+    "precio": 26000,
+    "orden": 91
+   },
+   {
+    "id": "fussili-salsa-rosa",
+    "categoria": "pastas",
+    "nombre": "Fussili salsa rosa",
+    "descripcion": "Fussilli with pink sauce",
+    "precio": 27500,
+    "orden": 92
+   },
+   {
+    "id": "fussili-bolognesa",
+    "categoria": "pastas",
+    "nombre": "Fussili bolognesa",
+    "descripcion": "Fussilli with Bolognese sauce",
+    "precio": 27500,
+    "orden": 93
+   },
+   {
+    "id": "sorrentinos-bolognesa-y-crema",
+    "categoria": "pastas",
+    "nombre": "Sorrentinos bolognesa y crema",
+    "descripcion": "Sorrentinos with Bolognese and cream",
+    "precio": 27000,
+    "orden": 94
+   },
+   {
+    "id": "sorrentinos-4-queso",
+    "categoria": "pastas",
+    "nombre": "Sorrentinos 4 queso",
+    "descripcion": "Sorrentinos with four cheese sauce (Quattro formaggi)",
+    "precio": 31000,
+    "orden": 95
+   },
+   {
+    "id": "estofado",
+    "categoria": "pastas",
+    "nombre": "Estofado",
+    "descripcion": "Beef Ragou",
+    "precio": 11000,
+    "orden": 96
+   },
+   {
+    "id": "bife-de-lomo",
+    "categoria": "parrilla",
+    "nombre": "Bife de lomo",
+    "descripcion": "Filet mignon",
+    "precio": 51500,
+    "orden": 97
+   },
+   {
+    "id": "12-bife-de-lomo",
+    "categoria": "parrilla",
+    "nombre": "½ Bife de lomo",
+    "descripcion": "½ Filet mignon",
+    "precio": 41500,
+    "orden": 98
+   },
+   {
+    "id": "bife-de-lomo-grisette",
+    "categoria": "parrilla",
+    "nombre": "Bife de lomo grisette",
+    "descripcion": "Filet mignon with peas and red peppers. Fried potatoes",
+    "precio": 63500,
+    "orden": 99
+   },
+   {
+    "id": "medallon-de-lomo",
+    "categoria": "parrilla",
+    "nombre": "Medallon de lomo",
+    "descripcion": "Filet mignon",
+    "precio": 65500,
+    "orden": 100
+   },
+   {
+    "id": "lomo-champignon",
+    "categoria": "parrilla",
+    "nombre": "Bife de lomo al champignon o a la pimienta",
+    "descripcion": "Filet mignon with mushrooms and pommes noisette, or with pepper sauce and pommes à la crème",
+    "precio": 65500,
+    "foto": "img/p-lomo-champignon-360.webp",
+    "orden": 101
+   },
+   {
+    "id": "bife-de-lomo-a-la-mostaza-con-papas-noisette",
+    "categoria": "parrilla",
+    "nombre": "Bife de lomo a la mostaza con papas noisette",
+    "descripcion": "Filet mignon in mustard sauce with noisette potatoes",
+    "precio": 65500,
+    "orden": 102
+   },
+   {
+    "id": "bife-chorizo",
+    "categoria": "parrilla",
+    "nombre": "Bife de chorizo",
+    "descripcion": "Sirloin steak",
+    "precio": 41000,
+    "foto": "img/p-bife-chorizo-360.webp",
+    "orden": 103
+   },
+   {
+    "id": "bife-de-costilla",
+    "categoria": "parrilla",
+    "nombre": "Bife de costilla",
+    "descripcion": "Steak on the bone",
+    "precio": 25500,
+    "orden": 104
+   },
+   {
+    "id": "asado-de-tira",
+    "categoria": "parrilla",
+    "nombre": "Asado de tira",
+    "descripcion": "Argentine rib steak",
+    "precio": 38000,
+    "orden": 105
+   },
+   {
+    "id": "brochette-mixto-carne-y-pollo-con-papas-pay",
+    "categoria": "parrilla",
+    "nombre": "Brochette mixto (carne y pollo) con papas pay",
+    "descripcion": "Beef and chicken brochette with straw fried potatoes",
+    "precio": 63500,
+    "orden": 106
+   },
+   {
+    "id": "matambre-con-guarnicion-cerdo",
+    "categoria": "parrilla",
+    "nombre": "Matambre con guarnición (cerdo)",
+    "descripcion": "Pork flank steak with garnish",
+    "precio": 38000,
+    "orden": 107
+   },
+   {
+    "id": "costillas-de-cerdo-con-guarnicion",
+    "categoria": "parrilla",
+    "nombre": "Costillas de cerdo con guarnición",
+    "descripcion": "Pork chops with· garnish",
+    "precio": 28000,
+    "orden": 108
+   },
+   {
+    "id": "costillas-de-cerdo-a-la-mostaza",
+    "categoria": "parrilla",
+    "nombre": "Costillas de cerdo a la mostaza",
+    "descripcion": "Pork chops in mustard sauce",
+    "precio": 34500,
+    "orden": 109
+   },
+   {
+    "id": "costillas-de-cerdo-a-la-riojana",
+    "categoria": "parrilla",
+    "nombre": "Costillas de cerdo a la riojana",
+    "descripcion": "Pork chops “Rioja” (ham, peas, red peppers, fried egg). Straw fried potatoes",
+    "precio": 37000,
+    "orden": 110
+   },
+   {
+    "id": "14-de-pollo-al-limon",
+    "categoria": "parrilla",
+    "nombre": "¼ de pollo al limón",
+    "descripcion": "Boneless chicken",
+    "precio": 17800,
+    "orden": 111
+   },
+   {
+    "id": "14-de-pollo-con-papas-fritas",
+    "categoria": "parrilla",
+    "nombre": "¼ de pollo con papas fritas",
+    "descripcion": "Boneless chicken with french fries",
+    "precio": 23000,
+    "orden": 112
+   },
+   {
+    "id": "14-de-pollo-al-champignon-con-papas-noisette",
+    "categoria": "parrilla",
+    "nombre": "¼ de pollo al champignon con papas noisette",
+    "descripcion": "Chicken with mushrooms and small fried potatoes",
+    "precio": 30000,
+    "orden": 113
+   },
+   {
+    "id": "bismark-con-guarnicion",
+    "categoria": "parrilla",
+    "nombre": "Bismark con guarnición",
+    "descripcion": "Homemade burger with garnish",
+    "precio": 23000,
+    "orden": 114
+   },
+   {
+    "id": "provoleta",
+    "categoria": "parrilla",
+    "nombre": "Provoleta",
+    "descripcion": "Provolone on the grill",
+    "precio": 18000,
+    "orden": 115
+   },
+   {
+    "id": "bondiola",
+    "categoria": "parrilla",
+    "nombre": "Bondiola a la parrilla",
+    "descripcion": "Con papas fritas y ensalada mixta · Bondiola steak with fries and salad",
+    "precio": 38000,
+    "orden": 116
+   },
+   {
+    "id": "chorizo",
+    "categoria": "parrilla",
+    "nombre": "Chorizo",
+    "descripcion": "Sausage",
+    "precio": 8500,
+    "orden": 117
+   },
+   {
+    "id": "rabas",
+    "categoria": "pescados",
+    "nombre": "Rabas a la romana",
+    "descripcion": "Deep fried calamari",
+    "precio": 31000,
+    "foto": "img/p-rabas-360.webp",
+    "orden": 118
+   },
+   {
+    "id": "rabas-a-la-provenzal",
+    "categoria": "pescados",
+    "nombre": "Rabas a la provenzal",
+    "descripcion": "Provençal calamari",
+    "precio": 32000,
+    "orden": 119
+   },
+   {
+    "id": "filet-de-merluza-a-la-milanesa-con-pure",
+    "categoria": "pescados",
+    "nombre": "Filet de merluza a la milanesa con pure",
+    "descripcion": "Hake in breadcrumbs with mashed potatoes",
+    "precio": 24500,
+    "orden": 120
+   },
+   {
+    "id": "filet-de-merluza-a-la-suiza",
+    "categoria": "pescados",
+    "nombre": "Filet de merluza a la suiza",
+    "descripcion": "Oven Baked hake “au gratin”",
+    "precio": 29000,
+    "orden": 121
+   },
+   {
+    "id": "lenguado-a-la-romana-con-pure",
+    "categoria": "pescados",
+    "nombre": "Lenguado a la romana con puré",
+    "descripcion": "Sole in batter with mashed potatoes",
+    "precio": 29500,
+    "orden": 122
+   },
+   {
+    "id": "lenguado-al-roquefort",
+    "categoria": "pescados",
+    "nombre": "Lenguado al roquefort",
+    "descripcion": "Sole in batter with blue cheese sauce",
+    "precio": 33000,
+    "orden": 123
+   },
+   {
+    "id": "merluza-en-trozos-a-la-gallega",
+    "categoria": "pescados",
+    "nombre": "Merluza en trozos a la gallega",
+    "descripcion": "Hake in galician Sauce (Spanish Paprika, onions, olive oil)",
+    "precio": 33000,
+    "orden": 124
+   },
+   {
+    "id": "merluza-en-trozos-a-la-catalana",
+    "categoria": "pescados",
+    "nombre": "Merluza en trozos a la Catalana",
+    "descripcion": "Hake in Catalan sauce (Red pepper, tomato, onion, shrimp and mussels)",
+    "precio": 49000,
+    "orden": 125
+   },
+   {
+    "id": "trucha",
+    "categoria": "pescados",
+    "nombre": "Trucha a la plancha con papas al natural",
+    "descripcion": "Grilled trout with boiled potatoes",
+    "precio": 37000,
+    "foto": "img/p-trucha-360.webp",
+    "orden": 126
+   },
+   {
+    "id": "trucha-rellena-rodi",
+    "categoria": "pescados",
+    "nombre": "Trucha rellena “Rodi”",
+    "descripcion": "Trout filled with sautéed leeks and parmesan",
+    "precio": 41500,
+    "etiquetas": [
+     "casa"
+    ],
+    "orden": 127
+   },
+   {
+    "id": "trucha-al-roquefort",
+    "categoria": "pescados",
+    "nombre": "Trucha al roquefort",
+    "descripcion": "Trout with blue cheese sauce",
+    "precio": 41500,
+    "orden": 128
+   },
+   {
+    "id": "salmon-rosado-a-la-plancha",
+    "categoria": "pescados",
+    "nombre": "Salmón rosado a la plancha",
+    "descripcion": "Red salmon on the grill",
+    "precio": 48000,
+    "orden": 129
+   },
+   {
+    "id": "12-salmon-rosado-a-la-plancha",
+    "categoria": "pescados",
+    "nombre": "½ Salmón rosado a la plancha",
+    "descripcion": "½ Red salmon on the grill",
+    "precio": 39000,
+    "orden": 130
+   },
+   {
+    "id": "salmon-rosado-al-roquefort",
+    "categoria": "pescados",
+    "nombre": "Salmón rosado al roquefort",
+    "descripcion": "Red salmon with blue cheese sauce",
+    "precio": 53000,
+    "orden": 131
+   },
+   {
+    "id": "12-salmon-rosado-al-roquefort",
+    "categoria": "pescados",
+    "nombre": "½ Salmón rosado al roquefort",
+    "descripcion": "½ Red salmon with blue cheese sauce",
+    "precio": 44000,
+    "orden": 132
+   },
+   {
+    "id": "salmon-rosado-a-la-gallega",
+    "categoria": "pescados",
+    "nombre": "Salmón rosado a la gallega",
+    "descripcion": "Red salmon in galician Sauce (Spanish Paprika, onions, olive oil)",
+    "precio": 48000,
+    "orden": 133
+   },
+   {
+    "id": "gambas-al-ajillo",
+    "categoria": "pescados",
+    "nombre": "Gambas al ajillo",
+    "descripcion": "Shrimp with garlic sauce",
+    "precio": 38000,
+    "orden": 134
+   },
+   {
+    "id": "pulpo",
+    "categoria": "pescados",
+    "nombre": "Pulpo a la gallega",
+    "descripcion": "Galician Octopus (Spanish paprika and olive oil with boiled potatoes)",
+    "precio": 130000,
+    "foto": "img/p-pulpo-360.webp",
+    "orden": 135
+   },
+   {
+    "id": "duraznos-o-zapallos-en-almibar",
+    "categoria": "postres",
+    "nombre": "Duraznos o Zapallos en almibar",
+    "descripcion": "Peaches or pumpkin in syrup",
+    "precio": 7500,
+    "orden": 136
+   },
+   {
+    "id": "higos-en-almibar",
+    "categoria": "postres",
+    "nombre": "Higos en almibar",
+    "descripcion": "Figs in syrup",
+    "precio": 8500,
+    "orden": 137
+   },
+   {
+    "id": "budin-de-pan",
+    "categoria": "postres",
+    "nombre": "Budín de pan",
+    "descripcion": "Bread pudding",
+    "precio": 9000,
+    "orden": 138
+   },
+   {
+    "id": "flan",
+    "categoria": "postres",
+    "nombre": "Flan casero",
+    "descripcion": "Homemade flan",
+    "precio": 8000,
+    "foto": "img/p-flan-360.webp",
+    "adicionales": [
+     {
+      "id": "crema",
+      "nombre": "Crema",
+      "precio": 3000
+     },
+     {
+      "id": "ddl",
+      "nombre": "Dulce de leche",
+      "precio": 3000
+     }
+    ],
+    "orden": 139
+   },
+   {
+    "id": "mousse-de-chocolate",
+    "categoria": "postres",
+    "nombre": "Mousse de chocolate",
+    "descripcion": "Chocolate mousse",
+    "precio": 10000,
+    "orden": 140
+   },
+   {
+    "id": "ensalada-de-frutas",
+    "categoria": "postres",
+    "nombre": "Ensalada de frutas",
+    "descripcion": "Fruit salad",
+    "precio": 8500,
+    "orden": 141
+   },
+   {
+    "id": "ensalada-de-frutas-con-helado",
+    "categoria": "postres",
+    "nombre": "Ensalada de frutas con helado",
+    "descripcion": "Fruit salad with ice cream",
+    "precio": 14000,
+    "orden": 142
+   },
+   {
+    "id": "frutillas-al-natural",
+    "categoria": "postres",
+    "nombre": "Frutillas al natural",
+    "descripcion": "Strawberries",
+    "precio": 10500,
+    "orden": 143
+   },
+   {
+    "id": "frutillas-con-crema",
+    "categoria": "postres",
+    "nombre": "Frutillas con crema",
+    "descripcion": "Strawberries with fresh cream",
+    "precio": 13500,
+    "orden": 144
+   },
+   {
+    "id": "frutillas-con-helado",
+    "categoria": "postres",
+    "nombre": "Frutillas con helado",
+    "descripcion": "Strawberries with ice cream",
+    "precio": 16000,
+    "orden": 145
+   },
+   {
+    "id": "manzana-banana-o-naranja",
+    "categoria": "postres",
+    "nombre": "Manzana, banana o naranja",
+    "descripcion": "Apple, orange or banana",
+    "precio": 5000,
+    "orden": 146
+   },
+   {
+    "id": "manzana-asada",
+    "categoria": "postres",
+    "nombre": "Manzana asada",
+    "descripcion": "Baked apple",
+    "precio": 8000,
+    "orden": 147
+   },
+   {
+    "id": "batata-o-membrillo",
+    "categoria": "postres",
+    "nombre": "Batata o Membrillo",
+    "descripcion": "Sweet potato or quince jelly",
+    "precio": 5000,
+    "orden": 148
+   },
+   {
+    "id": "rogel",
+    "categoria": "postres",
+    "nombre": "Rogel",
+    "descripcion": "Argentine “dulce de leche” and merengue cake",
+    "precio": 14000,
+    "orden": 149
+   },
+   {
+    "id": "torta-de-chocolate",
+    "categoria": "postres",
+    "nombre": "Torta de Chocolate",
+    "descripcion": "Chocolate Cake",
+    "precio": 14000,
+    "orden": 150
+   },
+   {
+    "id": "tiramisu",
+    "categoria": "postres",
+    "nombre": "Tiramisú",
+    "descripcion": "Tiramisú",
+    "precio": 11000,
+    "orden": 151
+   },
+   {
+    "id": "castanas-en-almibar",
+    "categoria": "postres",
+    "nombre": "Castañas en almíbar",
+    "descripcion": "Chestnut in syrup",
+    "precio": 11000,
+    "orden": 152
+   },
+   {
+    "id": "mamon-o-batatitas",
+    "categoria": "postres",
+    "nombre": "Mamón o batatitas",
+    "descripcion": "Mamey",
+    "precio": 11000,
+    "orden": 153
+   },
+   {
+    "id": "queso-y-dulce",
+    "categoria": "postres",
+    "nombre": "Queso y dulce",
+    "descripcion": "Cheese and quince or sweet potato",
+    "precio": 14000,
+    "orden": 154
+   },
+   {
+    "id": "torta-de-manzana",
+    "categoria": "postres",
+    "nombre": "Torta de manzana",
+    "descripcion": "Apple pie",
+    "precio": 14000,
+    "orden": 155
+   },
+   {
+    "id": "torta-de-manzana-con-helado",
+    "categoria": "postres",
+    "nombre": "Torta de manzana con helado",
+    "descripcion": "Apple pie with ice cream",
+    "precio": 19500,
+    "orden": 156
+   },
+   {
+    "id": "don-pedro",
+    "categoria": "helados",
+    "nombre": "Don Pedro",
+    "descripcion": "Ice-cream with nuts and whisky",
+    "precio": 14500,
+    "orden": 157
+   },
+   {
+    "id": "bombon-suizo",
+    "categoria": "helados",
+    "nombre": "Bombón suizo",
+    "descripcion": "Swiss chocolate",
+    "precio": 10000,
+    "orden": 158
+   },
+   {
+    "id": "almendrado",
+    "categoria": "helados",
+    "nombre": "Almendrado",
+    "descripcion": "Almond ice-cream",
+    "precio": 10000,
+    "orden": 159
+   },
+   {
+    "id": "charlotte",
+    "categoria": "helados",
+    "nombre": "Charlotte",
+    "descripcion": "Ice-cream with hot chocolate",
+    "precio": 11500,
+    "orden": 160
+   },
+   {
+    "id": "helados",
+    "categoria": "helados",
+    "nombre": "Helados",
+    "descripcion": "Ice-creams",
+    "precio": 11000,
+    "orden": 161
+   },
+   {
+    "id": "helado-de-limon-con-champagne",
+    "categoria": "helados",
+    "nombre": "Helado de limón con champagne",
+    "descripcion": "Lemon ice-cream with champagne",
+    "precio": 15000,
+    "orden": 162
+   },
+   {
+    "id": "bocha-de-helado",
+    "categoria": "helados",
+    "nombre": "Bocha de helado",
+    "descripcion": "Scoop of ice cream",
+    "precio": 8500,
+    "orden": 163
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "La comanda",
+  "verPedido": "Ver la comanda",
+  "carritoVacio": "Todavía no pediste nada. ¿Qué pido?"
+ }
+}
